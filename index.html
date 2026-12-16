@@ -38,10 +38,12 @@
       <p class="sub">Pure HTTP JSON scrapers running on 256MB RAM with zero residential proxy cost. Ready for Apify Store, Model Context Protocol (MCP) AI agents, n8n/Make automations, and REST API pipelines.</p>
     </div>
     <div style="display:flex; gap:8px; flex-wrap:wrap;">
-      <a class="btn" href="https://apify.com/thoughtful_jujube_nf1" target="_blank" rel="noopener">Apify Store (15 Actors) &rarr;</a>
-      <a class="btn" style="background:#0f766e; border:1px solid #14b8a6;" href="https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/devintel-startup-defi-hiring-sec-api" target="_blank" rel="noopener">RapidAPI Hub ($19–$49/mo)</a>
-      <a class="btn" style="background:#182240; border:1px solid #243055;" href="https://gootventure.gumroad.com/l/shsbm" target="_blank" rel="noopener">Apify PPE Starter Kit ($19)</a>
-      <a class="btn" style="background:#182240; border:1px solid #243055;" href="https://gootventure.gumroad.com/l/ozzsgr" target="_blank" rel="noopener">OAW 0.3 Starter Kit ($24)</a>
+      <a class="btn" href="https://apify.com/thoughtful_jujube_nf1" target="_blank" rel="noopener">Apify Store (20 Actors) &rarr;</a>
+      <a class="btn" style="background:#0f766e; border:1px solid #14b8a6;" href="https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/devintel-startup-defi-hiring-sec-api" target="_blank" rel="noopener">RapidAPI #1: Startup/DeFi/SEC</a>
+      <a class="btn" style="background:#0f766e; border:1px solid #14b8a6;" href="https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/devintel-oss-ai-papers-wordpress-remote-jobs-api" target="_blank" rel="noopener">RapidAPI #2: OSS/AI/Jobs/WP</a>
+      <a class="btn" style="background:#182240; border:1px solid #243055;" href="https://gootventure.gumroad.com/l/shsbm" target="_blank" rel="noopener">Apify PPE Kit ($19)</a>
+      <a class="btn" style="background:#182240; border:1px solid #243055;" href="https://gootventure.gumroad.com/l/ozzsgr" target="_blank" rel="noopener">OAW 0.3 Kit ($24)</a>
+      <a class="btn" style="background:#182240; border:1px solid #243055;" href="https://gootventure.gumroad.com/l/ggydczk" target="_blank" rel="noopener">RapidAPI+CF Kit ($29)</a>
     </div>
   </header>
 
@@ -96,7 +98,12 @@
       { slug:'sec-edgar-filings-intelligence', name:'SEC EDGAR Filings & Insider Trades Scraper', cat:'Finance & Crypto', status:'STAGED', price:'$0.002 / filing', desc:'Resolves US stock tickers to CIKs and extracts 10-K, 10-Q, 8-K, and Form 4 insider filings directly from official SEC APIs.' },
       { slug:'ai-papers-intelligence', name:'Hugging Face Daily Papers & ArXiv Scraper', cat:'Developer & AI', status:'STAGED', price:'$0.001 / paper', desc:'Combines Hugging Face Daily Papers upvotes with ArXiv category/keyword search plus automatic GitHub repo & PDF extraction.' },
       { slug:'npm-pypi-packages-intelligence', name:'npm & PyPI Packages Downloads Intelligence', cat:'Developer & AI', status:'STAGED', price:'$0.001 / package', desc:'Tracks 30-day downloads, versions, licenses, maintainer emails, and repo URLs across JavaScript and Python registries.' },
-      { slug:'github-trending-repos-intelligence', name:'GitHub Trending & High-Velocity Repos Scraper', cat:'Developer & AI', status:'STAGED', price:'$0.0015 / repo', desc:'Discovers breakout GitHub repos by creation window, language, topic, and calculated stars/day velocity.' }
+      { slug:'github-trending-repos-intelligence', name:'GitHub Trending & High-Velocity Repos Scraper', cat:'Developer & AI', status:'MONETIZED', price:'$0.0015 / repo', desc:'Discovers breakout GitHub repos by creation window, language, topic, and calculated stars/day velocity.' },
+      { slug:'cisa-kev-cve-intelligence', name:'CISA Known Exploited Vulnerabilities (KEV) Scraper', cat:'Developer & AI', status:'MONETIZED', price:'$0.002 / CVE', desc:'Monitors 1,800+ actively exploited CVEs with ransomware flags, due dates, CWEs, and patch actions.' },
+      { slug:'clinical-trials-intelligence', name:'ClinicalTrials.gov Biotech & Pharma Trials Scraper', cat:'B2B & Leads', status:'MONETIZED', price:'$0.0025 / trial', desc:'Extracts recruiting NIH clinical trials, sponsors, trial phases, enrollment counts, and investigator emails/phones.' },
+      { slug:'crypto-markets-coingecko-intelligence', name:'CoinGecko Crypto Markets & Trending Coins Scraper', cat:'Finance & Crypto', status:'MONETIZED', price:'$0.001 / coin', desc:'Pulls top market-cap crypto prices, 24h changes, volume, ATH drawdowns, and trending search tokens.' },
+      { slug:'us-federal-regulations-intelligence', name:'US Federal Register Rules & Executive Orders Scraper', cat:'Finance & Crypto', status:'MONETIZED', price:'$0.0015 / doc', desc:'Tracks official US agency rules, proposed regulations, and notices across SEC, FDA, FTC, and NIST.' },
+      { slug:'fda-recalls-enforcement-intelligence', name:'openFDA Drug, Food & Device Recalls Scraper', cat:'B2B & Leads', status:'MONETIZED', price:'$0.002 / recall', desc:'Monitors Class I/II/III FDA recalls across pharmaceuticals, food, and medical devices.' }
     ];
 
     function render() {
