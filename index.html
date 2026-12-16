@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevIntel Hub — 15 Proxy-Free Data Scrapers, MCP Tools &amp; Live Intelligence APIs</title>
+  <meta name="description" content="15 fast, proxy-free Pay-Per-Event Apify Actors and live data APIs for ATS jobs, Shopify stores, App Store reviews, Substack, Y Combinator startups, DeFi yields, DexScreener, SEC EDGAR filings, Hacker News, and AI research papers." />
+  <style>
+    :root { --bg:#0b1020; --card:#131a30; --border:#243055; --text:#eef2ff; --muted:#9aa7cc; --accent:#4f8cff; --green:#22c55e; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter,system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+    header { max-width:1180px; margin:0 auto; padding:36px 20px 20px; display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap; }
+    h1 { margin:0 0 8px; font-size:28px; letter-spacing:-0.02em; }
+    .sub { color:var(--muted); max-width:720px; margin:0; font-size:15px; }
+    main { max-width:1180px; margin:0 auto; padding:12px 20px 60px; }
+    .controls { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:18px; }
+    input, select, button { background:#0f162b; color:var(--text); border:1px solid var(--border); border-radius:8px; padding:10px 12px; font-size:14px; }
+    button { background:var(--accent); border-color:var(--accent); font-weight:600; cursor:pointer; }
+    button.sec { background:#182240; border-color:var(--border); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(320px, 1fr)); gap:14px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:10px; }
+    .row { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+    .badge { font-size:11px; font-weight:700; padding:3px 8px; border-radius:999px; background:#1b294d; color:#8cb4ff; }
+    .badge.live { background:#0e2e1d; color:var(--green); }
+    .title { font-weight:700; font-size:16px; }
+    .desc { color:var(--muted); font-size:13.5px; margin:0; flex:1; }
+    .price { font-family:ui-monospace,SFMono-Regular,monospace; font-size:12.5px; color:#c7d4ff; }
+    a.btn { display:inline-block; text-decoration:none; color:#fff; background:var(--accent); padding:8px 12px; border-radius:8px; font-size:13px; font-weight:600; text-align:center; }
+    .sandbox { margin-top:34px; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:18px; }
+    pre { background:#090e1c; border:1px solid var(--border); border-radius:8px; padding:12px; overflow:auto; max-height:320px; font-size:12.5px; color:#d8e3ff; }
+    footer { max-width:1180px; margin:0 auto; padding:20px; color:var(--muted); font-size:13px; border-top:1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>DevIntel Hub — 15 Proxy-Free Data Intelligence Actors &amp; MCP Tools</h1>
+      <p class="sub">Pure HTTP JSON scrapers running on 256MB RAM with zero residential proxy cost. Ready for Apify Store, Model Context Protocol (MCP) AI agents, n8n/Make automations, and REST API pipelines.</p>
+    </div>
+    <div>
+      <a class="btn" href="https://apify.com/thoughtful_jujube_nf1" target="_blank" rel="noopener">Open Apify Publisher Profile &rarr;</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="controls">
+      <input id="filterInput" type="search" placeholder="Filter 15 actors (jobs, shopify, defi, yc, sec, ai...)" style="flex:1; min-width:260px;" />
+      <select id="catFilter">
+        <option value="all">All Categories (15)</option>
+        <option value="B2B & Leads">B2B &amp; Leads</option>
+        <option value="Jobs & Hiring">Jobs &amp; Hiring</option>
+        <option value="Finance & Crypto">Finance &amp; Crypto</option>
+        <option value="E-Commerce & Apps">E-Commerce &amp; Apps</option>
+        <option value="Developer & AI">Developer &amp; AI</option>
+      </select>
+    </div>
+
+    <div id="catalogGrid" class="grid"></div>
+
+    <section class="sandbox">
+      <div class="row" style="margin-bottom:10px; flex-wrap:wrap;">
+        <div>
+          <div class="title">Live In-Browser Data Preview (Zero Auth)</div>
+          <p class="desc">Test real upstream public JSON intelligence live in your browser before automating full-scale runs on Apify.</p>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button type="button" onclick="runPreview('hn')">Preview Show HN</button>
+          <button type="button" class="sec" onclick="runPreview('defi')">Preview Top DeFi Yields</button>
+          <button type="button" class="sec" onclick="runPreview('hf')">Preview HF AI Papers</button>
+        </div>
+      </div>
+      <pre id="previewOut">Click any button above to fetch live JSON data directly from the browser...</pre>
+    </section>
+  </main>
+
+  <footer>
+    Built by DevIntel Studio &middot; Open-source utilities &amp; production Pay-Per-Event scrapers. All Actors expose native MCP endpoints on Apify Store.
+  </footer>
+
+  <script>
+    const ACTORS = [
+      { slug:'ats-jobs-intelligence', name:'Multi-ATS Jobs Scraper (6 Platforms)', cat:'Jobs & Hiring', status:'LIVE', price:'$0.003 / job', desc:'Scrapes Greenhouse, Ashby, Lever, SmartRecruiters, Workable & Recruitee across 50+ verified tech boards with salary parsing.' },
+      { slug:'shopify-catalog-intelligence', name:'Shopify Catalog & Tech Stack Scraper', cat:'E-Commerce & Apps', status:'LIVE', price:'$0.0008 / product · $0.005 / store', desc:'Extracts full Shopify product variants, discounts, stock status, plus 34-signature SaaS app, pixel, email & social enrichment.' },
+      { slug:'app-store-intelligence', name:'Apple App Store Search & Multi-Country Reviews', cat:'E-Commerce & Apps', status:'LIVE', price:'$0.002 / app · $0.0002 / review', desc:'Pulls iOS app metadata and up to 500 reviews per country with star rating & keyword filtering.' },
+      { slug:'substack-intelligence', name:'Substack Leaderboards & Newsletter Scraper', cat:'B2B & Leads', status:'LIVE', price:'$0.003 / pub · $0.001 / post', desc:'Scrapes 35 Substack paid & rising leaderboards, subscriber tiers, pricing plans, support emails, and cursor-paginated posts.' },
+      { slug:'remote-jobs-intelligence', name:'Remote Jobs Aggregator (4 Global Boards)', cat:'Jobs & Hiring', status:'LIVE', price:'$0.002 / job', desc:'Aggregates deduplicated remote listings across Remotive, Himalayas, Arbeitnow, and Jobicy in one unified JSON schema.' },
+      { slug:'prediction-markets-intelligence', name:'Prediction Markets & Arbitrage Scanner', cat:'Finance & Crypto', status:'MONETIZED', price:'$0.001 / market · $0.01 / arb pair', desc:'Unifies Polymarket, Kalshi, and Manifold live odds with automatic cross-exchange arbitrage detection.' },
+      { slug:'podcast-leads-intelligence', name:'Podcast Host Emails & RSS Episodes Scraper', cat:'B2B & Leads', status:'MONETIZED', price:'$0.004 / lead · $0.0005 / episode', desc:'Searches Apple Podcasts and parses live RSS XML feeds for verified host contact emails, websites, and MP3 audio URLs.' },
+      { slug:'yc-startups-intelligence', name:'Y Combinator Startups Directory & Email Enricher', cat:'B2B & Leads', status:'MONETIZED', price:'$0.0025 / startup', desc:'Filters 6,400+ YC companies through W27 by batch, industry, hiring status & team size with live homepage email/social enrichment.' },
+      { slug:'defi-yields-tokens-intelligence', name:'DeFi Yields (DefiLlama) & DexScreener Scraper', cat:'Finance & Crypto', status:'MONETIZED', price:'$0.0005 / pool · $0.001 / pair', desc:'Screens 15,000+ DefiLlama APY/TVL pools alongside real-time DexScreener boosted tokens, liquidity, FDV, and buy/sell ratios.' },
+      { slug:'hackernews-intelligence', name:'Hacker News Trends, Show HN & Who Is Hiring', cat:'Jobs & Hiring', status:'MONETIZED', price:'$0.0005 / story · $0.001 / hiring post', desc:'Extracts Show HN launches, front page stories, and structured monthly Who Is Hiring job leads with emails & remote flags.' },
+      { slug:'wordpress-plugins-intelligence', name:'WordPress.org Plugins Market Intelligence', cat:'E-Commerce & Apps', status:'STAGED', price:'$0.001 / plugin', desc:'Queries 79,000+ WordPress plugins with active installs, downloads, star breakdowns, support resolution %, and homepages.' },
+      { slug:'sec-edgar-filings-intelligence', name:'SEC EDGAR Filings & Insider Trades Scraper', cat:'Finance & Crypto', status:'STAGED', price:'$0.002 / filing', desc:'Resolves US stock tickers to CIKs and extracts 10-K, 10-Q, 8-K, and Form 4 insider filings directly from official SEC APIs.' },
+      { slug:'ai-papers-intelligence', name:'Hugging Face Daily Papers & ArXiv Scraper', cat:'Developer & AI', status:'STAGED', price:'$0.001 / paper', desc:'Combines Hugging Face Daily Papers upvotes with ArXiv category/keyword search plus automatic GitHub repo & PDF extraction.' },
+      { slug:'npm-pypi-packages-intelligence', name:'npm & PyPI Packages Downloads Intelligence', cat:'Developer & AI', status:'STAGED', price:'$0.001 / package', desc:'Tracks 30-day downloads, versions, licenses, maintainer emails, and repo URLs across JavaScript and Python registries.' },
+      { slug:'github-trending-repos-intelligence', name:'GitHub Trending & High-Velocity Repos Scraper', cat:'Developer & AI', status:'STAGED', price:'$0.0015 / repo', desc:'Discovers breakout GitHub repos by creation window, language, topic, and calculated stars/day velocity.' }
+    ];
+
+    function render() {
+      const q = document.getElementById('filterInput').value.trim().toLowerCase();
+      const cat = document.getElementById('catFilter').value;
+      const grid = document.getElementById('catalogGrid');
+      const filtered = ACTORS.filter(a => {
+        if (cat !== 'all' && a.cat !== cat) return false;
+        if (q && !`${a.name} ${a.desc} ${a.cat} ${a.slug}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+      grid.innerHTML = filtered.map(a => `
+        <article class="card">
+          <div class="row">
+            <span class="badge">${a.cat}</span>
+            <span class="badge ${a.status === 'LIVE' ? 'live' : ''}">${a.status}</span>
+          </div>
+          <div class="title">${a.name}</div>
+          <p class="desc">${a.desc}</p>
+          <div class="price">${a.price}</div>
+          <a class="btn" href="https://apify.com/thoughtful_jujube_nf1/${a.slug}" target="_blank" rel="noopener">Run on Apify / MCP &rarr;</a>
+        </article>
+      `).join('');
+    }
+
+    async function runPreview(kind) {
+      const out = document.getElementById('previewOut');
+      out.textContent = 'Fetching live upstream JSON...';
+      try {
+        let url = '';
+        if (kind === 'hn') url = 'https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=3';
+        if (kind === 'defi') url = 'https://yields.llama.fi/pools';
+        if (kind === 'hf') url = 'https://huggingface.co/api/daily_papers?limit=3';
+        const res = await fetch(url);
+        const data = await res.json();
+        const sample = kind === 'defi' ? (data.data || []).filter(x => x.stablecoin && x.tvlUsd > 5000000).slice(0, 3) : (data.hits || data).slice(0, 3);
+        out.textContent = JSON.stringify(sample, null, 2);
+      } catch (e) {
+        out.textContent = 'Preview error: ' + String(e);
+      }
+    }
+
+    document.getElementById('filterInput').addEventListener('input', render);
+    document.getElementById('catFilter').addEventListener('change', render);
+    render();
+  </script>
+</body>
+</html>
