@@ -2,6 +2,11 @@
 
 Live interactive catalog & browser preview: **https://alexgootvn4-0605.github.io/dev-intel-hub/**
 
+## Commercial Starter Kits & Edge APIs
+- **Apify Pay-Per-Event (PPE) TypeScript Actor Starter Kit**: https://gootventure.gumroad.com/l/shsbm
+- **Open Agentic Web (MVP 0.3) Multi-Agent Starter Kit + Conformance CLI**: https://gootventure.gumroad.com/l/ozzsgr
+- **RapidAPI Multi-Source Edge Gateway (Cloudflare Workers)**: https://github.com/alexgootvn4-0605/rapidapi-intelligence-gateway
+
 ## Production Apify Pay-Per-Event Actors (Zero Proxy, 256MB RAM)
 | # | Actor | Niche | Apify Store URL |
 |---:|---|---|---|
