@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DevIntel Hub — 20 Proxy-Free Data Scrapers, MCP Tools &amp; Live Intelligence APIs</title>
-  <meta name="description" content="20 fast, proxy-free Pay-Per-Event Apify Actors, 3 live RapidAPI Hub gateways, and 6 free browser tools for ATS jobs, Shopify stores, CISA KEV CVEs, ClinicalTrials, openFDA, SEC EDGAR, DeFi yields, YC startups, and AI papers." />
+  <title>DevIntel Hub — 21 Proxy-Free Data Scrapers, YouTube Transcripts, SpecPulse &amp; Live Intelligence APIs</title>
+  <meta name="description" content="21 fast Pay-Per-Event Apify Actors (including YouTube Transcript Intelligence 8.6k/mo niche + 20 proxy-free scrapers), SpecPulse OpenAPI/MCP Security Linter, RapidAPI Hub gateways, Gumroad starter kits, and 6 free browser tools." />
   <style>
     :root { --bg:#0b1020; --card:#131a30; --border:#243055; --text:#eef2ff; --muted:#9aa7cc; --accent:#4f8cff; --green:#22c55e; }
     * { box-sizing:border-box; }
@@ -34,11 +34,15 @@
 <body>
   <header>
     <div>
-      <h1>DevIntel Hub — 20 Proxy-Free Data Intelligence Actors &amp; MCP Tools</h1>
-      <p class="sub">Pure HTTP JSON scrapers running on 256MB RAM with zero residential proxy cost. Ready for Apify Store, Model Context Protocol (MCP) AI agents, n8n/Make automations, and REST API pipelines.</p>
+      <h1>DevIntel Hub — 21 Proxy-Free Data Actors, YouTube Transcripts &amp; SpecPulse</h1>
+      <p class="sub">21 Pay-Per-Event Apify Actors (led by <strong>YouTube Transcript Intelligence</strong> in an 8.6k/mo search niche + 20 zero-proxy 256MB HTTP scrapers), <strong>SpecPulse</strong> OpenAPI/MCP Security Linter, 3 live RapidAPI Hub gateways, and Gumroad kits/datasets.</p>
     </div>
     <div style="display:flex; gap:8px; flex-wrap:wrap;">
-      <a class="btn" href="https://apify.com/thoughtful_jujube_nf1" target="_blank" rel="noopener">Apify Store (20 Actors) &rarr;</a>
+      <a class="btn" href="https://apify.com/thoughtful_jujube_nf1" target="_blank" rel="noopener">Apify Store (21 Actors) &rarr;</a>
+      <a class="btn" style="background:#dc2626; border:1px solid #f87171;" href="https://apify.com/thoughtful_jujube_nf1/youtube-transcript-intelligence" target="_blank" rel="noopener">NEW: YouTube Transcripts ($0.002)</a>
+      <a class="btn" style="background:#2563eb; border:1px solid #60a5fa;" href="https://alexgootvn4-0605.github.io/specpulse-syntax-hacks-2026/" target="_blank" rel="noopener">SpecPulse OpenAPI/MCP Linter</a>
+      <a class="btn" style="background:#ec4899; border:1px solid #f472b6;" href="https://gootventure.gumroad.com" target="_blank" rel="noopener">Gumroad Store (Kits &amp; DBs) &rarr;</a>
+      <a class="btn" style="background:#0f766e; border:1px solid #14b8a6;" href="https://rapidapi.com/user/NguyenHuy-4D7dNhNGk" target="_blank" rel="noopener">RapidAPI Hub (All APIs) &rarr;</a>
       <a class="btn" style="background:#7c3aed; border:1px solid #a78bfa;" href="https://alexgootvn4-0605.github.io/devintel-free-tools/" target="_blank" rel="noopener">6 Free Browser Tools</a>
       <a class="btn" style="background:#0f766e; border:1px solid #14b8a6;" href="https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/devintel-startup-defi-hiring-sec-api" target="_blank" rel="noopener">RapidAPI #1: Startup/DeFi/SEC</a>
       <a class="btn" style="background:#0f766e; border:1px solid #14b8a6;" href="https://rapidapi.com/NguyenHuy-4D7dNhNGk/api/devintel-oss-ai-papers-wordpress-remote-jobs-api" target="_blank" rel="noopener">RapidAPI #2: OSS/AI/Jobs/WP</a>
@@ -56,9 +60,9 @@
 
   <main>
     <div class="controls">
-      <input id="filterInput" type="search" placeholder="Filter 20 actors (jobs, shopify, defi, yc, sec, cisa, fda, clinical, ai...)" style="flex:1; min-width:260px;" />
+      <input id="filterInput" type="search" placeholder="Filter 21 actors (youtube, jobs, shopify, defi, yc, sec, cisa, fda, clinical, ai...)" style="flex:1; min-width:260px;" />
       <select id="catFilter">
-        <option value="all">All Categories (20)</option>
+        <option value="all">All Categories (21)</option>
         <option value="B2B & Leads">B2B &amp; Leads</option>
         <option value="Jobs & Hiring">Jobs &amp; Hiring</option>
         <option value="Finance & Crypto">Finance &amp; Crypto</option>
@@ -91,6 +95,7 @@
 
   <script>
     const ACTORS = [
+      { slug:'youtube-transcript-intelligence', name:'YouTube Transcript & Metadata Scraper (8.6k/mo Niche)', cat:'Developer & AI', status:'LIVE', price:'$0.002 / video', desc:'Extracts timestamped YouTube subtitle segments, clean plain-text transcripts, word counts, and channel/view metadata for RAG pipelines and AI summarization.' },
       { slug:'ats-jobs-intelligence', name:'Multi-ATS Jobs Scraper (6 Platforms)', cat:'Jobs & Hiring', status:'LIVE', price:'$0.003 / job', desc:'Scrapes Greenhouse, Ashby, Lever, SmartRecruiters, Workable & Recruitee across 50+ verified tech boards with salary parsing.' },
       { slug:'shopify-catalog-intelligence', name:'Shopify Catalog & Tech Stack Scraper', cat:'E-Commerce & Apps', status:'LIVE', price:'$0.0008 / product · $0.005 / store', desc:'Extracts full Shopify product variants, discounts, stock status, plus 34-signature SaaS app, pixel, email & social enrichment.' },
       { slug:'app-store-intelligence', name:'Apple App Store Search & Multi-Country Reviews', cat:'E-Commerce & Apps', status:'LIVE', price:'$0.002 / app · $0.0002 / review', desc:'Pulls iOS app metadata and up to 500 reviews per country with star rating & keyword filtering.' },
